@@ -1,0 +1,308 @@
+*{
+    font-family:'inter',sans-serif; 
+
+}
+.container{
+    margin:0 auto;
+    width:90%;
+    margin-left:100px;
+    margin-top:30px;
+}
+.first {
+margin-top:0;
+width:40%;
+display:inline-block;
+
+margin-left:100px;
+margin-bottom:80px;
+}
+.size{
+    width:70%;
+    border:2px;
+    border-radius: 50%;
+    
+}
+img{
+    width:100%;
+    border-radius: 30px;
+}
+h1{
+    font-size: 60px;
+}
+p{
+    color: rgb(106, 105, 105);
+    font-size: 20px;
+    text-align: center;
+}
+button{
+ padding:20px;
+ border-radius: 10px;
+ font-size: 15px;
+}
+.journey{
+    background-color: black;
+    color: white;
+    width:200px;
+    
+}
+.learn{
+    background-color: white;
+    border-color: rgb(196, 192, 192);
+    width:150px;
+}
+h2{
+    font-size: 35px;
+    text-align: center;
+}
+.one{
+    width:30%;
+    Float:left;
+}
+.container-one{
+    
+    border-radius: 30px;
+    background-color: rgb(210, 238, 247);
+    padding:30px;
+    width:300px;
+    
+    
+}
+.container-two{
+    border-radius: 30px;
+    background-color: rgb(212, 251, 212);
+    padding:30px;
+    width:300px;
+    
+}
+.container-three{
+    border-radius:30px;
+    background-color: lavender;
+    padding:30px;
+    width:300px;
+}
+.choose {
+    font-size: 15px;
+    color:rgb(97, 96, 96);
+}
+h3{
+    text-align: center;
+}
+.green{
+    width:70px;
+    height:70px;
+    border-radius: 8px;
+    background-color: rgb(34, 158, 80);
+    margin:0 auto 15px auto;
+    padding-top:5px;
+}
+.purple{
+    width:70px;
+    height:70px;
+    border-radius: 8px;
+    background-color: rgb(113, 55, 164);
+    margin:0 auto 15px auto;
+    padding-top:5px;
+}
+.blue{
+    width:70px;
+    height:70px;
+    border-radius: 8px;
+    background-color: rgb(13, 60, 142);
+    margin:0 auto 15px auto; 
+    padding-top:5px;
+}
+.white{
+   width:40px;
+    height:40px;
+    border-radius: 8px;
+    background-color: rgb(255, 255, 255);
+    margin: 10px auto 5px auto;  
+    margin-bottom:10px;
+    margin-top:10px;
+}
+.whiteg{
+   width:40px;
+    height:40px;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    margin: 10px auto 5px auto;  
+    margin-bottom:10px;
+    margin-top:10px;
+}
+.thirdsec{
+    width:48%;
+    float:left;
+    margin-top:10px;
+
+    
+}
+.thirdsec2{
+    width:48%;
+    float:right;
+}
+
+.right{
+    text-align: left;
+    border-width:5px;
+}
+
+.clear-fix{
+    clear:both;
+}
+.cards{
+    width:30%;
+    float:left;
+
+}
+.bluecard{
+    background-color: rgb(210, 234, 251);
+    border-radius: 20px;
+    border-color: blue;
+    border:10px;
+    padding:10px;
+    width:350px;
+}
+.greencard{
+    background-color: rgb(225, 243, 225);
+    border-radius: 20px;
+    border-color: green;
+    padding:10px;
+    border:20px;
+    width:350px;
+
+}
+.purplecard{
+    background-color: rgb(243, 243, 254);
+    border-radius: 20px;
+    border-color: blueviolet;
+    padding:10px;
+    border:20px;
+    width:350px;
+    
+}
+.cards img{
+    width: 70px;
+    height:70px;
+    border-radius:50%;
+    fit:cover;
+    margin-bottom:5px;
+}
+.left{
+    margin-top:0;
+    padding-top:0;
+    display:block;
+    text-align:left;
+}
+.plus{
+    background-color: rgb(235, 238, 244);
+    border-radius:20px;
+    height:150px;
+    width:1200px;
+    margin-top:20px;
+    margin-left:40px;
+}
+.number{
+    width:25%;
+    float:left;
+
+}
+fieldset{
+    background-color: rgb(249, 248, 248);
+   margin-left:150px;
+    border-radius: 30px;
+    border-color:transparent;
+    width:600px;
+}
+
+form{
+    margin:100px;
+    
+
+}
+.formbutton{
+    width:800px;
+    padding:20px;
+    background-color: black;
+    color:white;
+    font-size:20px;
+    border-color:transparent;
+}
+footer{
+    background-color: rgb(44, 42, 58);
+    margin:0;
+    padding:10px;
+}
+.fitcore{
+width:50%;
+float:left;
+}
+.quicklinks{
+    width:25%;
+    float:left;
+}
+.contactinfo{
+    width:25%;
+    float:left;
+    padding-top:0px;
+
+}
+a{
+    color:grey;
+    text-decoration: none;
+}
+h4{
+    color:white;
+    text-align:left;
+}
+.whitee{
+    color:white;
+    text-align: left;
+}
+.leftt{
+    text-align: left;
+}
+.rightt{
+    text-align:right;
+}
+label{
+    color:black;
+    font-size:25px;
+    padding-right:250px;
+}
+input{
+    padding:25px;
+    width:700px;
+    border-radius:5px;
+    border-color:rgb(190, 190, 197);
+    border-width:0.5px;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+.name{
+    width:250px;
+    padding-right:80px;
+}
+.lefttt{
+    float:left;
+    width:50%;
+}
+.righttt{
+    float:right;
+    width:50%;
+}
+select{
+    width:800px;
+    padding:30px;
+    border-radius:20px;
+    border-color:transparent;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+.littlepic{
+    float:left;
+    width:50%;
+}
+.littletext{
+    float:right;
+    width:50%;
+}
